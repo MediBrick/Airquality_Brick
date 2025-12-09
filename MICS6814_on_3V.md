@@ -24,9 +24,9 @@ For 3.3V operation I computed the heater serial resistor as following:
 
 ## Sensing Voltage Divider
 
-The sensors have a large variation of basline resistance after they are manufactured. The sensor sensitivity is also varying over an oder of manitude. Therefore its difficult to predict an appropriate resistor.
+The sensors have a large variation of baseline resistance after they are manufactured. The sensor sensitivity is also varying over an oder of magnitude. Therefore its difficult to predict an appropriate resistor configuration.
 
-Ideally the sensor is operated in a clean environment and the sensor resistance is measured and then the voltage divider resistors are adjusted so that we have best readings at low concentrations. One optioin is to choose the voltage divider resistor so that is has the same value as the sensor in clean air. 
+Ideally the sensor is operated in a clean environment and the sensor resistance is measured and then the voltage divider resistors are adjusted so that we have ideal ADC readings at low concentrations. One option is to choose the voltage divider resistor so that it has the same value as the sensor in clean air.
 
 Using the circuit above and the data sheet:
 - The CO reading will decrease if concentration increases.
