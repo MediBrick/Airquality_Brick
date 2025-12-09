@@ -1,7 +1,7 @@
 # Airquality
 
-<a href="..\assets\pictures\Environment_Front_Closed_without_Plugins.jpg" target="_blank">
-  <img src="..\assets\pictures\Environment_Front_Closed_without_Plugins.jpg" style="width: 500px;">
+<a href=".\assets\pictures\Environment_Front_Closed_without_Plugins.jpg" target="_blank">
+  <img src=".\assets\pictures\Environment_Front_Closed_without_Plugins.jpg" style="width: 500px;">
 </a>
 
 The airquality solution uses several sensors:
@@ -83,3 +83,5 @@ These are the links to the OnShape Design files, which you can edit and modify i
   - [Brick Assembly](https://cad.onshape.com/documents/11cbfe9c3c739b6e8ecbf3d7/w/989b564ecd7f6d069e643ac0/e/85542f706be8cc7554218e8d)
   - [Air Quality Brick Side Plate](https://cad.onshape.com/documents/6f9a87cae125641fc3a0651c/w/6e25f32c6ac446efd4e51be7/e/7a2fa3c5e053c8442ada89bd)
 
+## Assembly &#128736;
+  - [Assembly Instructions](assembly.md)  

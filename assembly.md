@@ -1,7 +1,7 @@
 # Assembly of Airquality Board
 
-<a href="..\assets\pictures\Environment_Top_Open_with_Plugins.jpg" target="_blank">
-  <img src="..\assets\pictures\Environment_Top_Open_with_Plugins.jpg" style="width: 600px;">
+<a href=".\assets\pictures\Environment_Top_Open_with_Plugins.jpg" target="_blank">
+  <img src=".\assets\pictures\Environment_Top_Open_with_Plugins.jpg" style="width: 600px;">
 </a>
 
 ## QWIIC Connector
@@ -81,10 +81,10 @@ Require connections are in **bold**.
 - [Thing Plus C Pinout](https://cdn.sparkfun.com/assets/3/9/5/f/e/SparkFun_Thing_Plus_ESP32_WROOM_C_graphical_datasheet2.pdf)
 - [ESP32 S3 Pinout](https://learn.adafruit.com/assets/110811)
 
-<a href="../assets/ThingPlusC_PinOut.png" target="_blank"> 
-  <img src="../assets/ThingPlusC_PinOut.png" style="width: 500px;">
+<a href="./assets/ThingPlusC_PinOut.png" target="_blank"> 
+  <img src="./assets/ThingPlusC_PinOut.png" style="width: 500px;">
 </a>
 
-<a href="../assets/adafruit_products_Adafruit_Feather_ESP32-S3_Pinout.png" target="_blank">
-  <img src="../assets/adafruit_products_Adafruit_Feather_ESP32-S3_Pinout.png" style="width: 500px;">
+<a href="./assets/adafruit_products_Adafruit_Feather_ESP32-S3_Pinout.png" target="_blank">
+  <img src="./assets/adafruit_products_Adafruit_Feather_ESP32-S3_Pinout.png" style="width: 500px;">
 </a>
