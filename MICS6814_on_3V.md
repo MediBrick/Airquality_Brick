@@ -8,6 +8,8 @@ The horizontal connection is the heater and vertical is the sensor. The sensors 
 
 If you look at the [PIMORONI sensor](https://shop.pimoroni.com/products/mics6814-gas-sensor-breakout?variant=39296409305171) schematic, you will see that some of the connections are inverted. For example E and C are flipped as well as F and D.
 
+The data sheet is combining heating currents for $NH_3$ and $CO$ sensor, however for 3.3V operation one can not combine them.
+
 For 3.3V operation I computed the heater serial resistor as following:
 
 | Element | Voltage [V] | Current [A] | Power [W] | $R_{pre}$ [Ohm]
